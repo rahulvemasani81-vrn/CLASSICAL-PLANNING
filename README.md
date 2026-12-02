@@ -1,6 +1,6 @@
 # ExpNo:10 Implementation of Classical Planning Algorithm
-# Name: MOHAMED MUSTAFA HUSSAIN
-# Register Number:212224240091
+# Name:rahul
+# Register Number:212225230294
 # AIM:
 To solve Implementation of Classical Planning Algorithm using python.
 
